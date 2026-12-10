@@ -1,6 +1,20 @@
-.env
-.env.*
-*.pem
-*.key
-secrets/
-*.token
+# build artifacts
+build/
+dist/
+*.so
+*.o
+*.a
+gmon.out
+
+# python
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+
+# generated large test vectors (regenerate with tools/gen_vectors.py)
+tests/vectors.txt
+
+# editor / os
+*.swp
+.DS_Store
